@@ -19,7 +19,6 @@ Everything is fictional and for training only. Times are plant time, MST (UTC−
 | Nora Fenwick | I&C on call | Helps with the OP-07 checks by phone |
 | Priya Nandakumar | Reliability engineer, on leave until 4 Nov | Starts the RCA on 4 Nov with the bot |
 | The RCA bot | Claude Code with the DRWPA library and the historian export | Writes the draft RCA report |
-| DRWPA | DRWPA stands for Desert River Water & Power Authority. It's the fictional public utility that owns and operates Copper Canyon Dam | --- |
 
 1. **[The history](#1-three-weeks-of-history):** three weeks of plant data, recorded with both simulators.
 2. **[The control room](#2-the-control-room-2-and-3-november):** what the SCADA and the CH viewer
